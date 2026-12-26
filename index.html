@@ -3,12 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MixoPlay</title>
+  <title>MixoPlay: Party Games & More</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(160deg, #140f3d, #3b1670);
+      color: #fff;
+      min-height: 100vh;
+      text-align: center;
+      padding: 48px 20px;
+    }
+    main { max-width: 760px; margin: auto; }
+    h1 {
+      font-size: clamp(44px, 10vw, 72px);
+      background: linear-gradient(90deg, #ff5c9a, #b44cff, #1fa8ff, #3fd45a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .tagline { font-size: 20px; margin: 8px 0 28px; color: #d9d2ff; }
+    .button {
+      display: inline-block;
+      background: #3fd45a;
+      color: #07210d;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 16px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 44px 0;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      border: 2px solid;
+      border-radius: 20px;
+      padding: 24px 16px;
+    }
+    .card span { font-size: 40px; }
+    .card h2 { font-size: 20px; margin: 8px 0; }
+    .card p { color: #d9d2ff; line-height: 1.5; }
+    footer { color: #b7aee6; font-size: 14px; line-height: 2; }
+    footer a { color: #fff; }
+  </style>
 </head>
 <body>
-  <h1>MixoPlay: Party Games & More</h1>
-  <p>Mini games, party games and more in one app.</p>
-  <p><a href="https://play.google.com/store/apps/details?id=com.mixoplay.app">Get it on Google Play</a></p>
-  <p><a href="https://sites.google.com/view/mixoplay/home">Privacy policy</a></p>
+  <main>
+    <h1>MixoPlay</h1>
+    <p class="tagline">Party games, mini games and more in one app</p>
+    <a class="button" href="https://play.google.com/store/apps/details?id=com.mixoplay.app">Get it on Google Play</a>
+
+    <section class="cards">
+      <div class="card" style="border-color:#ff5c9a">
+        <span>🎉</span><h2>Party Games</h2>
+        <p>Play Imposter, Mafia and more with friends.</p>
+      </div>
+      <div class="card" style="border-color:#1fa8ff">
+        <span>⚔️</span><h2>Challenge Friends</h2>
+        <p>Go head to head in games like Chess.</p>
+      </div>
+      <div class="card" style="border-color:#3fd45a">
+        <span>🏆</span><h2>Play Solo</h2>
+        <p>Enjoy mini games and beat your own score.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>English · العربية · Français · Español</p>
+      <p><a href="https://sites.google.com/view/mixoplay/home">Privacy Policy</a></p>
+    </footer>
+  </main>
 </body>
 </html>
